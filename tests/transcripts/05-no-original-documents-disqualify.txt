@@ -1,0 +1,15 @@
+Agent: Good morning, I am Priya calling from Aangan Capital. Am I speaking with Ramesh Kumar?
+Customer: Yes, speaking.
+Agent: I am calling because Aangan Capital has a Loan Against Property offer for our existing customers. You can borrow against a property you own, up to 75 lakh. Would you like me to check quickly if this fits you?
+Customer: Yes, tell me more.
+Agent: First, can you tell me what kind of property it is? Is it a house or a flat, a shop or an office, or a factory?
+Customer: It is a flat.
+Agent: Is the property in your name alone, or is it a joint property with family or partners?
+Customer: It is in my name alone.
+Agent: Do you have the original property documents with you, ready for verification?
+Customer: No, I only have a photocopy.
+Agent: Thank you. For this offer we need the original papers ready for checking, so we cannot go ahead right now. Once you have them, you can call us back. Thank you.
+
+Outcome: disqualified
+End reason: no_documents
+Collected: {'property_type': 'residential', 'ownership': 'sole'}

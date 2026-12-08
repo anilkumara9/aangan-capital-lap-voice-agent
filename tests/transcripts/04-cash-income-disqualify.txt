@@ -1,0 +1,23 @@
+Agent: Good morning, I am Priya calling from Aangan Capital. Am I speaking with Ramesh Kumar?
+Customer: Yes, speaking.
+Agent: I am calling because Aangan Capital has a Loan Against Property offer for our existing customers. You can borrow against a property you own, up to 75 lakh. Would you like me to check quickly if this fits you?
+Customer: Yes, tell me more.
+Agent: First, can you tell me what kind of property it is? Is it a house or a flat, a shop or an office, or a factory?
+Customer: It is a house.
+Agent: Is the property in your name alone, or is it a joint property with family or partners?
+Customer: It is in my name alone.
+Agent: Do you have the original property documents with you, ready for verification?
+Customer: Yes, I have the original documents ready.
+Agent: How much would you like to borrow?
+Customer: I need 30 lakh.
+Agent: So that is 30 lakh, that is Rs 3,000,000. Is that right?
+Customer: Yes, that is right.
+Agent: Are you salaried, or do you run your own business?
+Customer: I am salaried.
+Agent: And does your income come into your bank account, or do you get it in cash?
+Customer: I get my salary in cash.
+Agent: Thank you for telling me. For this offer the income needs to come into a bank account, so cash income does not fit it. I will not take more of your time. Thank you.
+
+Outcome: disqualified
+End reason: cash_income
+Collected: {'property_type': 'residential', 'ownership': 'sole', 'documents': 'original_available', 'loan_amount': 3000000, 'occupation': 'salaried'}

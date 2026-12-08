@@ -1,0 +1,7 @@
+Agent: Good morning, I am Priya calling from Aangan Capital. Am I speaking with Ramesh Kumar?
+Customer: Sorry, wrong number, he does not live here.
+Agent: Sorry about that, thank you for telling me.
+
+Outcome: wrong_person
+End reason: wrong_person
+Collected: {}

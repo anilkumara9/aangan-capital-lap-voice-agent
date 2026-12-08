@@ -1,0 +1,11 @@
+Agent: Good morning, I am Priya calling from Aangan Capital. Am I speaking with Ramesh Kumar?
+Customer: Yes, speaking.
+Agent: I am calling because Aangan Capital has a Loan Against Property offer for our existing customers. You can borrow against a property you own, up to 75 lakh. Would you like me to check quickly if this fits you?
+Customer: Yes, tell me more.
+Agent: First, can you tell me what kind of property it is? Is it a house or a flat, a shop or an office, or a factory?
+Customer: Actually I already have a loan on this property.
+Agent: Thank you for telling me. For a loan transfer, a specialist will call you shortly. I will pass this on. Thank you.
+
+Outcome: transfer
+End reason: existing_loan
+Collected: {}
