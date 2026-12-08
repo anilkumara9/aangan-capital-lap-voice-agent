@@ -1,0 +1,40 @@
+{
+  "retell": {
+    "source": "gilbarbara",
+    "url": "https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/retell-icon.svg",
+    "file": "retell.svg",
+    "bytes": 2474
+  },
+  "elevenlabs": {
+    "source": "gilbarbara",
+    "url": "https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/elevenlabs-icon.svg",
+    "file": "elevenlabs.svg",
+    "bytes": 453
+  },
+  "github": {
+    "source": "svgl",
+    "url": "https://svgl.app/library/github_light.svg",
+    "file": "github.svg",
+    "bytes": 997,
+    "dark_file": "github_dark.svg",
+    "dark_url": "https://svgl.app/library/github_dark.svg"
+  },
+  "python": {
+    "source": "svgl",
+    "url": "https://svgl.app/library/python.svg",
+    "file": "python.svg",
+    "bytes": 1126
+  },
+  "brain": {
+    "source": "lucide",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static/icons/brain.svg",
+    "file": "brain.svg",
+    "bytes": 682
+  },
+  "googledrive": {
+    "source": "svgl",
+    "url": "https://svgl.app/library/drive.svg",
+    "file": "googledrive.svg",
+    "bytes": 1372
+  }
+}

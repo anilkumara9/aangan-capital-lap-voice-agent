@@ -6,7 +6,22 @@ they fit the offer. If they fit, a senior loan expert calls them back.
 If they do not fit, the agent says so politely and ends the call.
 
 The agent is Priya, female, professional and warm. She speaks English
-by default and Hindi when the call is in Hindi.
+by default and Hindi when the call is in Hindi. She runs on Retell AI.
+See `RETELL_SETUP.md` for the live agent details.
+
+## System design
+
+![System design](docs/system-design.png)
+
+The customer calls in, Priya in Retell checks the seven things, then
+hands a qualified customer to a senior loan expert, a transfer customer
+to a transfer specialist, and ends the call for everyone else. The
+prompt and the Python tests live in GitHub, and call recordings and
+transcripts go to Google Drive. The diagram is also in
+[docs/system-design.html](docs/system-design.html) and
+[docs/system-design-dark.png](docs/system-design-dark.png).
+It was made with the stack-diagram skill
+(`npx skills add caru-ini/stack-diagram`).
 
 ## Files
 
@@ -24,6 +39,10 @@ by default and Hindi when the call is in Hindi.
 - `TESTING_NOTES.md` says what was planned, what broke in testing,
   and what changed because of it.
 - `PLATFORM_RESEARCH.md` compares Bolna and Retell for this job.
+- `RETELL_SETUP.md` says how the live Retell agent is set up, and
+  that the live test calls are still open.
+- `docs/system-design.png` is the system design diagram, with the
+  HTML version in `docs/system-design.html`.
 
 ## The rules, in short
 
@@ -73,26 +92,26 @@ time of writing.
 
 ## How to use the prompt on a voice platform
 
-1. Sign up on Bolna or Retell. See `PLATFORM_RESEARCH.md` first.
-   Bolna is the first choice for this job, for the reasons in that file.
-2. Create a new agent. Name it Priya. Set the gender to female.
-   Pick a professional Indian English voice for English, and a Hindi
-   voice for the Hindi agent.
-3. Paste `prompts/system-prompt.txt` into the agent instructions.
-4. Set the variables the prompt uses: company_name Aangan Capital,
+Platform used: Retell AI. The agent Priya is already built there,
+voice Monika (en-IN), English plus Hindi, model Tell 1, prompt pasted
+and saved as a draft. See `RETELL_SETUP.md` for the full details.
+
+1. Open the Priya agent in Retell.
+2. Paste `prompts/system-prompt.txt` into the agent instructions,
+   if it is not already there.
+3. Set the variables the prompt uses: company_name Aangan Capital,
    agent_name Priya, agent_gender female, customer_name for each call,
    language_to_speak English or Hindi, and the date and time.
-5. Make a web test call first, then a real call to your own number.
+4. Make a web test call first, then a real call to your own number.
    Save the recording and the transcript for each call.
 
 ## What is still not done
 
-This repo has the prompt, the code, and the simulated tests. It does
-not yet have a live call recording, because that needs a Bolna or
-Retell account and a phone number to call, and neither was set up
-here. No account was created under the boss name, no money was spent,
-and nothing was pushed to GitHub yet. Those three steps need the boss:
-confirm the GitHub account to push to, sign up on Bolna, and give the
-number for the live test calls. Once the live calls are done, their
-recordings and transcripts go in a Google Drive folder set to anyone
-with the link, and that link goes in the submission form.
+This repo has the prompt, the code, the simulated tests, and the
+system design diagram. It is pushed to GitHub at
+https://github.com/anilkumara9/aangan-capital-lap-voice-agent, and
+the prompts and transcripts are in a Google Drive folder set to
+anyone with the link. What it does not yet have is a live call
+recording, because that needs a person with a microphone to run
+the Retell web test calls. Once those are done, their recordings
+and transcripts go in the same Drive folder.
