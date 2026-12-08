@@ -93,3 +93,7 @@ live call on Bolna or Retell, at least one in Hindi, with the
 recording and transcript saved. That step is still open, because it
 needs an account and a phone number. See the README for what is
 still blocked.
+
+## Live Retell attempt, 8 Dec 2026
+
+Retell agent Priya was built and the full prompt was pasted and saved. A web test call was tried from the browser on this machine. It stayed on Connecting for about two minutes with an empty transcript, the browser could not read the page audio, and no microphone prompt appeared. Call History showed 0 sessions, so no call was recorded and nothing was spent. The free trial still shows $10.00. This is a microphone limit on that browser, not a prompt failure. The live calls still need a person with a microphone, using the three scripts in RETELL_SETUP.md.
